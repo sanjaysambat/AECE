@@ -1,276 +1,155 @@
-# 🧠 AECE - Autonomous Ethical Cognition Engine
+# 🧠 AECE 2.0 — Autonomous Ethical Cognition Engine
 
-> An AI-powered Ethical Decision-Making System designed to analyze user inputs, detect ethical concerns, and provide transparent, explainable, and responsible AI decisions.
+> A full-stack, local-first AI Ethical Decision-Making, Governance, Risk, Fairness, and Explainability platform built as a TypeScript `pnpm` monorepo.
 
-![Status](https://img.shields.io/badge/Status-Development-blue)
-![AI](https://img.shields.io/badge/AI-Ethical%20Decision%20Making-success)
+![Status](https://img.shields.io/badge/Status-Active-blue)
+![Architecture](https://img.shields.io/badge/Architecture-pnpm%20Monorepo-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
-# 📖 Overview
+## 📖 Overview
 
-AECE (Autonomous Ethical Cognition Engine) is an intelligent AI system that evaluates user queries using ethical reasoning principles.
+**AECE 2.0 (Autonomous Ethical Cognition Engine)** evaluates actions and AI system decisions across five ethical reasoning frameworks and produces transparent, auditable, and explainable governance outcomes.
 
-Unlike traditional AI systems that only generate responses, AECE analyzes:
+Every decision is scored across:
+- **Utilitarian** — net benefit and harm minimization
+- **Deontological** — duties, rights, and rule compliance
+- **Virtue Ethics** — moral character and integrity
+- **Care Ethics** — stakeholder relationships and impact
+- **Contextual** — situational and domain constraints
 
-- Ethical implications
-- Fairness
-- Bias detection
-- Safety risks
-- Transparency
-- Explainable AI (XAI)
-
-The goal is to make AI systems more trustworthy, responsible, and human-centric.
+AECE 2.0 runs cleanly out of the box with **zero paid dependencies**: it uses embedded **PGlite** (PostgreSQL in Node) for local development when `DATABASE_URL` is unset, connects to **PostgreSQL / Neon** in production, and supports deterministic rule-based cognition (`AI_PROVIDER=disabled`), local **Ollama** (`AI_PROVIDER=ollama`), or opt-in **OpenAI** (`AI_PROVIDER=openai` with `CLOUD_AI_ENABLED=true`).
 
 ---
 
-# 🚀 Features
+## 🚀 Key Modules & Features
 
-✅ AI-based Ethical Decision Making
-
-✅ Explainable AI (XAI)
-
-✅ Bias Detection
-
-✅ Risk Assessment
-
-✅ Ethical Recommendation Engine
-
-✅ Modern Responsive UI
-
-✅ REST API Integration
-
-✅ Secure Backend Architecture
-
-✅ Modular Project Structure
+- **Command Center** — Real-time ethical decision telemetry and system status
+- **Cognition Lab** — Multi-framework ethical analysis with live WebSocket (`/ws`) updates
+- **Explainability Lab** — Transparent reasoning breakdown and framework attribution
+- **Fairness Lab** — Fairness evaluations and bias assessment tracking
+- **Risk Intelligence** — Persistent risk register and mitigation tracking
+- **Simulation Lab** — Ethical scenario simulation runs and event timelines
+- **Research Workbench** — Structured ethical experiments, test cases, and results
+- **AI System Registry** — Catalog of AI systems, models, and datasets
+- **Governance Center** — Configurable framework weights, review workflows, and manual overrides
+- **Audit Trail & Decision History** — Hash-chained audit events and searchable decision logs
+- **Workspace Auth & Bootstrap** — Session-cookie authentication with Initial Owner workspace setup
 
 ---
 
-# 🏗️ System Architecture
+## 💻 Tech Stack
 
-User
-
-↓
-
-Frontend (HTML, CSS, JavaScript / React)
-
-↓
-
-Backend API (Node.js + Express)
-
-↓
-
-Ethical Decision Engine
-
-↓
-
-AI Analysis Module
-
-↓
-
-Response Generator
-
-↓
-
-Results Dashboard
+- **Monorepo**: `pnpm` workspaces + TypeScript (`~5.9`)
+- **Frontend (`artifacts/aece`)**: React 19, Vite 7, Tailwind CSS v4, Radix UI, TanStack React Query, Recharts, Framer Motion, Three.js (`@react-three/fiber`, `@react-three/drei`)
+- **Backend (`artifacts/api-server`)**: Node.js 24, Express 5, WebSocket (`ws`), Pino logging
+- **Database (`lib/db`)**: Drizzle ORM + PostgreSQL (`pg`) / embedded PGlite (`@electric-sql/pglite`) with additive SQL migrations (`0001`–`0005`)
+- **Validation & API Spec (`lib/api-spec`, `lib/api-zod`, `lib/api-client-react`)**: OpenAPI + Orval + Zod
 
 ---
 
-# 💻 Tech Stack
+## 📂 Project Structure
 
-## Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-
-## Backend
-
-- Node.js
-- Express.js
-
-## Database
-
-- PostgreSQL
-
-## AI / ML
-
-- Python
-- Ethical Rule Engine
-- NLP Concepts
-
-## Tools
-
-- VS Code
-- Git
-- GitHub
-- Postman
-
----
-
-# 📂 Project Structure
-
-```
-AECE-project/
-│
-├── frontend/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   └── index.html
-│
-├── backend/
-│   ├── routes/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── server.js
-│   └── package.json
-│
-├── database/
-│
-├── docs/
-│
-├── README.md
-│
-└── LICENSE
+```text
+AECE/
+├── artifacts/
+│   ├── aece/                 # React + Vite frontend (port 5173)
+│   │   └── src/pages/        # CommandCenter, CognitionLab, ExplainabilityLab,
+│   │                         # FairnessLab, RiskIntelligence, SimulationLab,
+│   │                         # ResearchWorkbench, AiSystemRegistry, GovernanceCenter,
+│   │                         # AuditTrail, DecisionHistory, ReportsCenter, WorkspaceSettings
+│   ├── api-server/           # Express 5 API + WebSocket server (port 3001)
+│   │   └── src/routes/v1/    # auth, workspaces, projects, registry, analyses,
+│   │                         # decisions, scenarios, weights, risks, fairness,
+│   │                         # simulations, experiments, governance, reports, audit, health
+│   └── mockup-sandbox/       # Component preview sandbox
+├── lib/
+│   ├── api-client-react/     # Generated React Query hooks
+│   ├── api-spec/             # OpenAPI specification & Orval config
+│   ├── api-zod/              # Shared Zod schemas
+│   └── db/                   # Drizzle ORM schema & additive migrations (0001–0005)
+├── docs/                     # Setup, API, user guide, and Render/Neon deployment docs
+├── scripts/                  # Workspace utility scripts
+├── .env.example              # Environment template (PGlite / PostgreSQL / AI provider)
+├── render.yaml               # Render single-service deployment blueprint
+├── pnpm-workspace.yaml       # Workspace packages & dependency catalog
+└── package.json              # Root typecheck, test, and build scripts
 ```
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Local Development Setup
 
-## Clone Repository
+### Prerequisites
+- **Node.js** v20+ (v24 recommended)
+- **pnpm** v10+
+- *(Optional)* **Ollama** running at `http://127.0.0.1:11434` if using `AI_PROVIDER=ollama`
 
+### 1. Clone & Install
 ```bash
 git clone https://github.com/sanjaysambat/AECE.git
+cd AECE
+pnpm install
 ```
 
-Move into project
+### 2. Configure Environment (Optional)
+Copy `.env.example` to `.env` if you want to customize settings. By default:
+- Leaving `DATABASE_URL` unset uses embedded **PGlite** (`./lib/db/pglite-data`) automatically.
+- `AI_PROVIDER=disabled` uses deterministic 5-framework evaluation; `AI_PROVIDER=ollama` uses local Ollama with deterministic fallback.
 
+### 3. Start Backend & Frontend (Two Terminals)
+
+**Terminal 1 — API Server (`http://localhost:3001`):**
 ```bash
-cd AECE-project
+pnpm --filter @workspace/api-server run dev
 ```
 
-Install Dependencies
-
+**Terminal 2 — Vite Frontend (`http://localhost:5173`):**
 ```bash
-npm install
+pnpm --filter @workspace/aece run dev
 ```
 
-Run Server
-
-```bash
-npm start
-```
-
-or
-
-```bash
-node server.js
-```
+Open **`http://localhost:5173/`** in your browser. On first launch, AECE presents the **Create Governance Workspace** screen to initialize the primary owner account.
 
 ---
 
-# 📊 Workflow
+## 🧪 Scripts & Production Build
 
-1. User enters a query
-2. AI receives the input
-3. Ethical Analysis starts
-4. Bias Detection
-5. Risk Evaluation
-6. Explainability Module
-7. Ethical Recommendation
-8. Final AI Response
-
----
-
-# 🎯 Project Objectives
-
-- Build Responsible AI
-- Promote Ethical Decision Making
-- Improve AI Transparency
-- Reduce Algorithmic Bias
-- Enhance User Trust
-- Support Explainable AI
-
----
-#web link
-
-https://aece-8hpg.vercel.app/
-
----
-
-# 🔮 Future Enhancements
-
-- GPT Integration
-- Voice Assistant
-- Multi-language Support
-- Real-time Ethical Monitoring
-- AI Dashboard
-- Cloud Deployment
-- User Authentication
-- Admin Panel
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork this repository
-
-2. Create a new branch
+Run from the repository root:
 
 ```bash
-git checkout -b feature-name
+pnpm run typecheck   # TypeScript project-reference check across all packages
+pnpm run test        # Run workspace tests
+pnpm run build       # Typecheck + build frontend and API server bundles
 ```
 
-3. Commit your changes
-
+In production (`NODE_ENV=production` with `DATABASE_URL` set):
 ```bash
-git commit -m "Added new feature"
+node artifacts/api-server/dist/index.cjs
 ```
-
-4. Push your branch
-
-```bash
-git push origin feature-name
-```
-
-5. Open a Pull Request
+The Express server serves both `/api/v1/*`, `/ws`, and the compiled frontend bundle (`artifacts/aece/dist/public`) from a single origin. See [docs/AECE_2_0_RENDER_DEPLOYMENT.md](docs/AECE_2_0_RENDER_DEPLOYMENT.md) and [docs/ZERO_COST_RENDER_DEPLOYMENT.md](docs/ZERO_COST_RENDER_DEPLOYMENT.md) for deployment details.
 
 ---
 
-# 👨‍💻 Author
+## 📚 Documentation
 
-## SANJAY
-
-B.Tech Artificial Intelligence & Data Science
-
-Loyola Institute of Technology
-
-GitHub:
-https://github.com/sanjaysambat
+- [Setup & Installation Guide](docs/AECE_2_0_SETUP_AND_INSTALLATION.md)
+- [API Documentation](docs/AECE_2_0_API_DOCUMENTATION.md)
+- [User Guide](docs/AECE_2_0_USER_GUIDE.md)
+- [Local PGlite Setup](docs/LOCAL_PGLITE_SETUP.md)
+- [Neon PostgreSQL Setup](docs/NEON_SETUP.md)
+- [Zero-Cost Render Deployment](docs/ZERO_COST_RENDER_DEPLOYMENT.md)
 
 ---
 
-# 📄 License
+## 👨‍💻 Author
+
+**SANJAY**  
+GitHub: https://github.com/sanjaysambat
+
+---
+
+## 📄 License
 
 This project is licensed under the MIT License.
-
----
-
-# ⭐ Support
-
-If you found this project helpful,
-
-⭐ Star this repository
-
-🍴 Fork the repository
-
-📢 Share with others
-
-Thank you for visiting the AECE Project!
