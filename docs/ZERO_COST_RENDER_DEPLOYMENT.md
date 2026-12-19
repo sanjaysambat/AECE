@@ -6,7 +6,7 @@
 
 ## 1. Prerequisites
 
-- GitHub repository `https://github.com/sakthi2006-creater/AECE-project` (`main` branch)
+- GitHub repository `https://github.com/sanjaysambat/AECE` (`main` branch)
 - Neon Free PostgreSQL project with pooled `DATABASE_URL` (see [NEON_SETUP.md](./NEON_SETUP.md))
 
 ---

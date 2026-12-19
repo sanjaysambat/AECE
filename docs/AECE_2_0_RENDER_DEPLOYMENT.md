@@ -8,7 +8,7 @@ Same-origin hosting ensures HTTP-only authentication cookies (`SameSite=Lax; Sec
 
 ## 1. Render Service Configuration
 
-Create **one** **Web Service** linked to `https://github.com/sakthi2006-creater/AECE-project` (`main` branch):
+Create **one** **Web Service** linked to `https://github.com/sanjaysambat/AECE` (`main` branch):
 
 | Setting | Value |
 |---|---|
@@ -103,7 +103,7 @@ Then verify in a second terminal or browser at `http://localhost:10000`:
 
 ### Deploying Updates
 1. Verify locally: `pnpm run typecheck`, `pnpm run test`, `pnpm run build`, and `git diff --check`.
-2. Push verified commits to `main` on `https://github.com/sakthi2006-creater/AECE-project`.
+2. Push verified commits to `main` on `https://github.com/sanjaysambat/AECE`.
 3. Render triggers `pnpm install --frozen-lockfile && pnpm run build`, verifies `artifacts/aece/dist/public/index.html` and `artifacts/api-server/dist/index.cjs` exist, starts `node artifacts/api-server/dist/index.cjs`, and probes `/api/v1/health/live` before shifting traffic.
 
 ### Safe Rollback Procedure

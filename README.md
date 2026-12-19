@@ -145,7 +145,7 @@ AECE-project/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/sakthi2006-creater/AECE-project.git
+git clone https://github.com/sanjaysambat/AECE.git
 ```
 
 Move into project
@@ -246,14 +246,14 @@ git push origin feature-name
 
 # 👨‍💻 Author
 
-## Sakthivel R
+## SANJAY
 
 B.Tech Artificial Intelligence & Data Science
 
 Loyola Institute of Technology
 
 GitHub:
-https://github.com/sakthi2006-creater
+https://github.com/sanjaysambat
 
 ---
 
