@@ -296,9 +296,9 @@ export function AeceCinematicBanner({
           setPointerOffset({ x: nx * 12, y: ny * 8 });
         }}
         onPointerLeave={() => setPointerOffset({ x: 0, y: 0 })}
-        className={`relative w-full aspect-[16/9] overflow-hidden bg-gradient-to-br from-white via-[#F6F3FF] to-[#ECFEFF] ${
+        className={`relative w-full md:aspect-[16/9] overflow-hidden bg-gradient-to-br from-white via-[#F6F3FF] to-[#ECFEFF] ${
           chromeLess
-            ? "rounded-none"
+            ? "aspect-[16/9] rounded-none"
             : "rounded-3xl border border-violet-200/80 shadow-[0_32px_80px_-24px_rgba(109,40,217,0.22)]"
         }`}
       >
@@ -338,7 +338,7 @@ export function AeceCinematicBanner({
         {/* Main 1200x675 Vector Cinematic Stage */}
         <svg
           viewBox="0 0 1200 675"
-          className="relative z-10 h-full w-full"
+          className="relative z-10 w-full aspect-[16/9] md:h-full block"
           role="img"
           aria-label="AECE 2.0 Autonomous Ethical Cognition Engine cinematic presentation"
         >
@@ -787,26 +787,71 @@ export function AeceCinematicBanner({
           </div>
         </div>
 
-        {/* Mobile Compact Capability Strip (shown on small screens) */}
-        <div
-          className="pointer-events-none absolute inset-x-3 bottom-12 z-20 flex md:hidden flex-wrap justify-center gap-1"
-          style={{ opacity: progress(t, 14.0, 17.5) }}
-        >
-          {[...LEFT_MODULES, ...RIGHT_MODULES].map((mod) => (
-            <span
-              key={mod.label}
-              className="rounded-md border border-violet-200/80 bg-white/80 px-1.5 py-0.5 text-[8.5px] font-semibold text-slate-700 backdrop-blur-sm"
+        {/* Mobile Stacked Capabilities + Final Presentation (no overlap on small viewports) */}
+        {!chromeLess && (
+          <div className="relative z-20 flex md:hidden flex-col gap-3 px-3.5 pb-4 pt-1">
+            <div
+              className="grid grid-cols-2 gap-1.5"
+              style={{ opacity: progress(t, 13.8, 17.5) }}
             >
-              {mod.label}
-            </span>
-          ))}
-        </div>
+              {[...LEFT_MODULES, ...RIGHT_MODULES].map((mod) => {
+                const Icon = mod.icon;
+                const p = progress(t, mod.start, mod.end);
+                return (
+                  <div
+                    key={mod.label}
+                    className="flex items-center gap-1.5 rounded-lg border border-violet-200/80 bg-white/85 px-2 py-1.5 text-[10.5px] font-semibold text-slate-800 backdrop-blur-sm"
+                    style={{ opacity: p }}
+                  >
+                    <Icon className="h-3 w-3 shrink-0 text-violet-600" />
+                    <span className="truncate">{mod.label}</span>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div
+              className="flex flex-col items-center gap-2 rounded-2xl border border-violet-200/90 bg-white/90 px-3 py-2.5 text-center backdrop-blur-md shadow-[0_10px_28px_-12px_rgba(91,33,182,0.22)]"
+              style={{ opacity: finalBarProgress }}
+            >
+              <span className="font-mono text-[9.5px] font-semibold tracking-[0.11em] text-violet-900">
+                LOCAL-FIRST AI | EXPLAINABLE | FAIR | AUDITABLE | GOVERNED
+              </span>
+              {onExplore ? (
+                <button
+                  type="button"
+                  onClick={onExplore}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-cyan-600 px-3.5 py-1.5 text-[11px] font-semibold text-white shadow-[0_6px_20px_-4px_rgba(124,58,237,0.55)] cursor-pointer"
+                >
+                  <Sparkles className="h-3.5 w-3.5" />
+                  Explore AECE 2.0
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </button>
+              ) : (
+                <a
+                  href="https://aece-platform-a44j.onrender.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-cyan-600 px-3.5 py-1.5 text-[11px] font-semibold text-white shadow-[0_6px_20px_-4px_rgba(124,58,237,0.55)]"
+                >
+                  <Sparkles className="h-3.5 w-3.5" />
+                  Explore AECE 2.0
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              )}
+              <span className="inline-flex items-center gap-1 font-mono text-[10px] text-slate-600 break-all">
+                <GitBranch className="h-3 w-3 shrink-0 text-cyan-600" />
+                https://aece-platform-a44j.onrender.com/
+              </span>
+            </div>
+          </div>
+        )}
 
         {/* ============================================================== */}
-        {/* SCENE 5: Final Product Presentation Bar & CTA                  */}
+        {/* SCENE 5: Desktop Final Product Presentation Bar & CTA          */}
         {/* ============================================================== */}
         <div
-          className="absolute inset-x-4 bottom-3 sm:bottom-4 z-30 flex flex-col items-center gap-2"
+          className="hidden md:flex absolute inset-x-4 bottom-3 sm:bottom-4 z-30 flex-col items-center gap-2"
           style={{
             opacity: finalBarProgress,
             transform: `translate3d(0, ${(1 - finalBarProgress) * 16}px, 0)`,
