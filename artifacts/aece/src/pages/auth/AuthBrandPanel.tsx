@@ -1,4 +1,5 @@
-import { Database, FileText, Layers, Lock, Search, ShieldCheck, WifiOff } from "lucide-react";
+import { useLocation } from "wouter";
+import { Database, FileText, Layers, Lock, Play, Search, ShieldCheck, WifiOff } from "lucide-react";
 import { EthicalIntelligenceNetwork } from "@/components/aece";
 
 const PIPELINE = [
@@ -10,6 +11,8 @@ const PIPELINE = [
 ];
 
 export function AuthBrandPanel() {
+  const [, navigate] = useLocation();
+
   return (
     <div className="hidden lg:flex flex-col justify-between p-9 xl:p-11 relative overflow-hidden">
       {/* Top Brand Header */}
@@ -35,6 +38,15 @@ export function AuthBrandPanel() {
             <Layers className="w-3 h-3 text-cyan-400" />
             AI ETHICS · EVALUATION · GOVERNANCE
           </span>
+
+          <button
+            type="button"
+            onClick={() => navigate("/launch")}
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-500/20 border border-violet-400/45 text-[10px] font-mono tracking-[0.08em] text-violet-100 hover:bg-violet-500/30 transition cursor-pointer"
+          >
+            <Play className="w-3 h-3 text-cyan-300" />
+            LAUNCH PRESENTATION
+          </button>
         </div>
 
         <div className="space-y-2.5 pt-1">

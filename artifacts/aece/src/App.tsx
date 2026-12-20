@@ -1,5 +1,5 @@
 import { Suspense, lazy } from "react";
-import { Switch, Route, Router as WouterRouter } from "wouter";
+import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ThemeProvider } from "next-themes";
 import { MotionConfig } from "framer-motion";
@@ -54,6 +54,9 @@ const ReportsCenter = lazy(() =>
 const WorkspaceSettings = lazy(() =>
   import("@/pages/WorkspaceSettings").then((m) => ({ default: m.WorkspaceSettings })),
 );
+const LaunchShowcase = lazy(() =>
+  import("@/pages/LaunchShowcase").then((m) => ({ default: m.LaunchShowcase })),
+);
 const NotFound = lazy(() => import("@/pages/not-found"));
 
 const queryClient = new QueryClient({
@@ -72,7 +75,16 @@ const queryClient = new QueryClient({
 });
 
 function ProtectedRouter() {
+  const [location] = useLocation();
   const { isLoading, error, authenticated, refreshAuth } = useAuth();
+
+  if (location === "/launch" || location === "/banner") {
+    return (
+      <Suspense fallback={<LoadingView label="Loading AECE 2.0 presentation..." />}>
+        <LaunchShowcase />
+      </Suspense>
+    );
+  }
 
   if (isLoading) {
     return (
@@ -117,6 +129,7 @@ function ProtectedRouter() {
           <Route path="/research" component={ResearchWorkbench} />
           <Route path="/reports" component={ReportsCenter} />
           <Route path="/settings" component={WorkspaceSettings} />
+          <Route path="/launch" component={LaunchShowcase} />
           <Route component={NotFound} />
         </Switch>
       </Suspense>
