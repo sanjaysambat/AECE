@@ -1,158 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 540" width="1600" height="540" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-labelledby="title desc">
   <title id="title">AECE 2.0 — Autonomous Ethical Cognition Engine</title>
-  <desc id="desc">Bright futuristic white, lavender, violet, purple, and cyan presentation banner for AECE 2.0 with the central ethical neural core and five ethical frameworks.</desc>
+  <desc id="desc">Bright Aurora Hero banner featuring clean typography on the left and a 3D-shaded translucent holographic neural sphere on the right.</desc>
   <defs>
-    <linearGradient id="bg-bright" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg-aurora" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="52%" stop-color="#F5F3FF" />
+      <stop offset="46%" stop-color="#FAF8FF" />
+      <stop offset="72%" stop-color="#F3EFFF" />
       <stop offset="100%" stop-color="#ECFEFF" />
     </linearGradient>
-
-    <radialGradient id="lavender-bloom" cx="76%" cy="48%" r="42%">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30" />
-      <stop offset="48%" stop-color="#22D3EE" stop-opacity="0.16" />
+    <radialGradient id="bloom-violet" cx="77%" cy="49%" r="34%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#22D3EE" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-
-    <radialGradient id="cyan-bloom" cx="18%" cy="20%" r="36%">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.24" />
+    <radialGradient id="bloom-cyan" cx="90%" cy="22%" r="24%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.20" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-
-    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1E1B4B" />
-      <stop offset="55%" stop-color="#6D28D9" />
-      <stop offset="100%" stop-color="#0891B2" />
-    </linearGradient>
-
-    <linearGradient id="violet-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7C3AED" />
-      <stop offset="55%" stop-color="#8B5CF6" />
+    <linearGradient id="ver-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="45%" stop-color="#8B5CF6" />
       <stop offset="100%" stop-color="#06B6D4" />
     </linearGradient>
-
-    <linearGradient id="wave-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="glass-sphere" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="48%" stop-color="#F5F3FF" stop-opacity="0.78" />
+      <stop offset="84%" stop-color="#DDD6FE" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#A5F3FC" stop-opacity="0.50" />
+    </radialGradient>
+    <radialGradient id="core-heart" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wave-line" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
-      <stop offset="35%" stop-color="#7C3AED" stop-opacity="0.26" />
-      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.24" />
+      <stop offset="80%" stop-color="#06B6D4" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-
-    <pattern id="fine-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7C3AED" stroke-opacity="0.06" stroke-width="1" />
-    </pattern>
-
-    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="1600" height="540" rx="28" fill="url(#bg-bright)" />
-  <rect width="1600" height="540" rx="28" fill="url(#fine-grid)" />
-  <rect width="1600" height="540" rx="28" fill="url(#lavender-bloom)" />
-  <rect width="1600" height="540" rx="28" fill="url(#cyan-bloom)" />
-  <rect x="1.5" y="1.5" width="1597" height="537" rx="26.5" fill="none" stroke="#DDD6FE" stroke-width="2" />
+  <rect width="1280" height="460" fill="url(#bg-aurora)" />
+  <rect width="1280" height="460" fill="url(#bloom-violet)" />
+  <rect width="1280" height="460" fill="url(#bloom-cyan)" />
 
-  <!-- Ambient light wave -->
-  <path d="M -20 420 C 320 350, 680 480, 1020 390 S 1380 440, 1620 360" fill="none" stroke="url(#wave-stroke)" stroke-width="2.5" />
-  <path d="M -20 130 C 360 180, 740 80, 1120 150 S 1420 110, 1620 170" fill="none" stroke="url(#wave-stroke)" stroke-width="1.8" />
+  <!-- Subtle flowing aurora silk lines -->
+  <path d="M 480 205 C 660 175, 860 275, 1280 200" fill="none" stroke="url(#wave-line)" stroke-width="2" />
+  <path d="M 500 250 C 700 290, 920 190, 1280 255" fill="none" stroke="url(#wave-line)" stroke-width="1.6" />
 
   <!-- Left Content -->
-  <g transform="translate(84, 78)">
-    <!-- Logo + Eyebrow -->
-    <g>
-      <rect x="0" y="0" width="66" height="66" rx="18" fill="#FFFFFF" fill-opacity="0.9" stroke="#C4B5FD" stroke-width="1.8" />
-      <path d="M 33 12 L 50 22 V 44 L 33 54 L 16 44 V 22 Z" fill="#F5F3FF" stroke="url(#violet-cyan)" stroke-width="2.4" stroke-linejoin="round" />
-      <path d="M 33 12 V 25 M 50 22 L 40 28 M 50 44 L 40 38 M 33 54 V 41 M 16 44 L 26 38 M 16 22 L 26 28" stroke="#0891B2" stroke-width="2" stroke-linecap="round" />
-      <circle cx="33" cy="33" r="6.5" fill="url(#violet-cyan)" filter="url(#soft-glow)" />
+  <g transform="translate(68, 50)">
+    <rect x="0" y="0" width="52" height="52" rx="15" fill="#FFFFFF" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5" />
+    <path d="M 26 11 L 39 18.5 V 33.5 L 26 41 L 13 33.5 V 18.5 Z" fill="#F5F3FF" stroke="url(#ver-grad)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M 26 11 V 21 M 39 18.5 L 30.5 23.4 M 39 33.5 L 30.5 28.6 M 26 41 V 31 M 13 33.5 L 21.5 28.6 M 13 18.5 L 21.5 23.4" stroke="#0891B2" stroke-width="1.7" stroke-linecap="round" />
+    <circle cx="26" cy="26" r="4.2" fill="url(#ver-grad)" />
 
-      <rect x="84" y="16" width="330" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#DDD6FE" stroke-width="1.3" />
-      <circle cx="102" cy="32" r="4.5" fill="#06B6D4" />
-      <text x="116" y="36.5" fill="#5B21B6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">INTELLIGENCE MUST BE ACCOUNTABLE</text>
+    <rect x="66" y="10" width="328" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#C4B5FD" stroke-width="1" />
+    <circle cx="84" cy="26" r="3.8" fill="#06B6D4" />
+    <text x="96" y="30" fill="#5B21B6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">AUTONOMOUS ETHICAL COGNITION ENGINE</text>
+
+    <text x="0" y="168" fill="#13103A" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="86" font-weight="800" letter-spacing="-3">AECE <tspan fill="url(#ver-grad)">2.0</tspan></text>
+    <text x="2" y="206" fill="#312E81" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20.5" font-weight="600">Explainable AI Governance &amp; Ethical Decision Intelligence</text>
+    <text x="2" y="236" fill="#475569" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5">Local-first multi-framework ethical evaluation across five normative lenses — built</text>
+    <text x="2" y="259" fill="#475569" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5">for transparency, fairness, risk intelligence, and verifiable auditability.</text>
+
+    <g transform="translate(0, 326)">
+      <rect x="0" y="0" width="128" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.9" stroke="#DDD6FE" />
+      <circle cx="15" cy="15" r="3" fill="#7C3AED" />
+      <text x="25" y="19" fill="#3B0764" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">5 FRAMEWORKS</text>
+
+      <rect x="136" y="0" width="160" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.9" stroke="#A5F3FC" />
+      <circle cx="151" cy="15" r="3" fill="#06B6D4" />
+      <text x="161" y="19" fill="#155E75" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">EXPLAINABLE &amp; FAIR</text>
+
+      <rect x="304" y="0" width="186" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.9" stroke="#DDD6FE" />
+      <circle cx="319" cy="15" r="3" fill="#9333EA" />
+      <text x="329" y="19" fill="#3B0764" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">LOCAL-FIRST &amp; AUDITABLE</text>
+
+      <rect x="498" y="0" width="142" height="30" rx="15" fill="url(#ver-grad)" />
+      <text x="569" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Explore AECE 2.0 →</text>
     </g>
-
-    <!-- Title & Subtitle -->
-    <text x="0" y="156" fill="url(#title-grad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="84" font-weight="800" letter-spacing="-1.5">AECE <tspan fill="#0891B2">2.0</tspan></text>
-    <text x="4" y="202" fill="#4C1D95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" letter-spacing="3.6">AUTONOMOUS ETHICAL COGNITION ENGINE</text>
-
-    <text x="4" y="246" fill="#334155" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="500">Explainable multi-framework ethical decision intelligence, governance,</text>
-    <text x="4" y="274" fill="#334155" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="500">fairness, risk intelligence, and cryptographic auditability.</text>
-
-    <!-- Trust Bar & CTA -->
-    <g transform="translate(0, 314)">
-      <rect x="0" y="0" width="710" height="58" rx="18" fill="#FFFFFF" fill-opacity="0.88" stroke="#DDD6FE" stroke-width="1.5" />
-      <text x="24" y="34" fill="#4C1D95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1">LOCAL-FIRST AI  |  EXPLAINABLE  |  FAIR  |  AUDITABLE  |  GOVERNED</text>
-
-      <rect x="528" y="11" width="166" height="36" rx="12" fill="url(#violet-cyan)" />
-      <text x="611" y="34" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">Explore AECE 2.0 →</text>
-    </g>
-
-    <text x="6" y="402" fill="#0E7490" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">https://aece-platform-a44j.onrender.com/</text>
   </g>
 
-  <!-- Right Visualization: Holographic Neural Brain + 5 Ethical Frameworks -->
-  <g transform="translate(1210, 270)">
-    <!-- Orbital Rings -->
-    <circle cx="0" cy="0" r="190" fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="0" cy="0" r="144" fill="none" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1.6" stroke-dasharray="32 14">
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="0" cy="0" r="102" fill="none" stroke="#7C3AED" stroke-opacity="0.36" stroke-width="1.6" stroke-dasharray="16 10">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite" />
-    </circle>
+  <!-- Right 3D Shaded Holographic Sphere -->
+  <g transform="translate(992, 224)">
+    <ellipse cx="0" cy="172" rx="135" ry="22" fill="#6D28D9" fill-opacity="0.11" />
+    <!-- Tilted Orbital Ellipses -->
+    <ellipse cx="0" cy="0" rx="168" ry="62" transform="rotate(-18)" fill="none" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.8" />
+    <ellipse cx="0" cy="0" rx="188" ry="56" transform="rotate(24)" fill="none" stroke="#06B6D4" stroke-opacity="0.58" stroke-width="1.8" />
+    <ellipse cx="0" cy="0" rx="146" ry="74" transform="rotate(48)" fill="none" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1.5" />
 
-    <!-- Connecting curves to 5 Frameworks -->
-    <path d="M 0 -76 Q 16 -125, 0 -174" fill="none" stroke="#7C3AED" stroke-opacity="0.48" stroke-width="1.8" />
-    <path d="M 72 -24 Q 140 -55, 200 -64" fill="none" stroke="#0891B2" stroke-opacity="0.48" stroke-width="1.8" />
-    <path d="M 46 62 Q 112 108, 134 152" fill="none" stroke="#6D28D9" stroke-opacity="0.48" stroke-width="1.8" />
-    <path d="M -46 62 Q -112 108, -134 152" fill="none" stroke="#0E7490" stroke-opacity="0.48" stroke-width="1.8" />
-    <path d="M -72 -24 Q -140 -55, -200 -64" fill="none" stroke="#9333EA" stroke-opacity="0.48" stroke-width="1.8" />
+    <!-- Glass Sphere -->
+    <circle cx="0" cy="0" r="114" fill="url(#glass-sphere)" stroke="url(#ver-grad)" stroke-width="2.2" />
+    <circle cx="0" cy="0" r="54" fill="url(#core-heart)" />
+    <path d="M -86 -58 A 104 104 0 0 1 -8 -103" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="3.2" stroke-linecap="round" />
 
-    <!-- Neural Brain Core -->
-    <circle cx="0" cy="0" r="76" fill="#FFFFFF" fill-opacity="0.92" stroke="url(#violet-cyan)" stroke-width="2.2" />
-    <path d="M -4 -48 C -24 -50, -52 -36, -56 -14 C -59 4, -50 20, -40 31 C -33 40, -18 47, -4 44 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2" />
-    <path d="M 4 -48 C 24 -50, 52 -36, 56 -14 C 59 4, 50 20, 40 31 C 33 40, 18 47, 4 44 Z" fill="#ECFEFF" stroke="#0891B2" stroke-width="2.2" />
-    <path d="M -46 -16 C -28 -36, -12 -36, -6 -10 M -48 10 C -28 2, -16 16, -8 30 M 46 -16 C 28 -36, 12 -36, 6 -10 M 48 10 C 28 2, 16 16, 8 30" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-linecap="round" />
-    <circle cx="0" cy="-2" r="8" fill="url(#violet-cyan)" filter="url(#soft-glow)">
-      <animate attributeName="r" values="7;9.5;7" dur="3s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- 5 Ethical Framework Glass Pills -->
-    <g transform="translate(0, -180)">
-      <rect x="-86" y="-20" width="172" height="40" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#A78BFA" stroke-width="1.5" />
-      <circle cx="-66" cy="0" r="4" fill="#7C3AED" />
-      <text x="-54" y="5" fill="#1E1B4B" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Utilitarian Ethics</text>
+    <!-- Geodesic Neural Lattice -->
+    <g stroke="url(#ver-grad)" stroke-opacity="0.58" stroke-width="1.4" fill="none">
+      <path d="M 0 -92 L 64 -62 L 90 12 L 48 78 L -34 86 L -86 30 L -74 -52 Z" />
+      <path d="M 0 -92 L -26 -24 L 46 -18 L 64 -62 M -26 -24 L -74 -52 M -26 -24 L -48 34 L 22 44 L 46 -18 L 90 12 M 22 44 L 48 78 M -48 34 L -86 30 M -48 34 L -34 86" />
+    </g>
+    <g>
+      <circle cx="0" cy="-92" r="4" fill="#7C3AED" />
+      <circle cx="64" cy="-62" r="4.2" fill="#0891B2" />
+      <circle cx="90" cy="12" r="4" fill="#7C3AED" />
+      <circle cx="48" cy="78" r="4" fill="#06B6D4" />
+      <circle cx="-34" cy="86" r="4.2" fill="#6D28D9" />
+      <circle cx="-86" cy="30" r="4" fill="#0891B2" />
+      <circle cx="-74" cy="-52" r="4" fill="#7C3AED" />
+      <circle cx="-26" cy="-24" r="4.5" fill="#06B6D4" />
+      <circle cx="46" cy="-18" r="4.5" fill="#7C3AED" />
+      <circle cx="22" cy="44" r="4.2" fill="#0891B2" />
+      <circle cx="-48" cy="34" r="4.2" fill="#7C3AED" />
     </g>
 
-    <g transform="translate(206, -64)">
-      <rect x="-94" y="-20" width="188" height="40" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#67E8F9" stroke-width="1.5" />
-      <circle cx="-74" cy="0" r="4" fill="#0891B2" />
-      <text x="-62" y="5" fill="#1E1B4B" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Deontological Ethics</text>
-    </g>
+    <!-- 5 Framework Micro-Pills -->
+    <g font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700">
+      <rect x="-44" y="-180" width="88" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#7C3AED" stroke-width="1.4" />
+      <circle cx="-32" cy="-168" r="3" fill="#7C3AED" />
+      <text x="-24" y="-164" fill="#1E1B4B">Utilitarian</text>
 
-    <g transform="translate(142, 154)">
-      <rect x="-78" y="-20" width="156" height="40" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#A78BFA" stroke-width="1.5" />
-      <circle cx="-58" cy="0" r="4" fill="#6D28D9" />
-      <text x="-46" y="5" fill="#1E1B4B" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Virtue Ethics</text>
-    </g>
+      <rect x="148" y="-64" width="106" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#0891B2" stroke-width="1.4" />
+      <circle cx="160" cy="-52" r="3" fill="#0891B2" />
+      <text x="168" y="-48" fill="#1E1B4B">Deontological</text>
 
-    <g transform="translate(-142, 154)">
-      <rect x="-74" y="-20" width="148" height="40" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#67E8F9" stroke-width="1.5" />
-      <circle cx="-54" cy="0" r="4" fill="#0E7490" />
-      <text x="-42" y="5" fill="#1E1B4B" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Care Ethics</text>
-    </g>
+      <rect x="89" y="124" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#6D28D9" stroke-width="1.4" />
+      <circle cx="101" cy="136" r="3" fill="#6D28D9" />
+      <text x="109" y="140" fill="#1E1B4B">Virtue</text>
 
-    <g transform="translate(-206, -64)">
-      <rect x="-90" y="-20" width="180" height="40" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#C084FC" stroke-width="1.5" />
-      <circle cx="-70" cy="0" r="4" fill="#9333EA" />
-      <text x="-58" y="5" fill="#1E1B4B" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Contextual Ethics</text>
+      <rect x="-157" y="124" width="62" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#06B6D4" stroke-width="1.4" />
+      <circle cx="-145" cy="136" r="3" fill="#06B6D4" />
+      <text x="-137" y="140" fill="#1E1B4B">Care</text>
+
+      <rect x="-248" y="-64" width="90" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#9333EA" stroke-width="1.4" />
+      <circle cx="-236" cy="-52" r="3" fill="#9333EA" />
+      <text x="-228" y="-48" fill="#1E1B4B">Contextual</text>
     </g>
   </g>
 </svg>
