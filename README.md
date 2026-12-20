@@ -1,3 +1,5 @@
+![AECE 2.0 Banner](assets/aece-banner.svg)
+
 # 🧠 AECE 2.0 — Autonomous Ethical Cognition Engine
 
 > A full-stack, local-first AI Ethical Decision-Making, Governance, Risk, Fairness, and Explainability platform built as a TypeScript `pnpm` monorepo.
@@ -53,6 +55,8 @@ AECE 2.0 runs cleanly out of the box with **zero paid dependencies**: it uses em
 
 ```text
 AECE/
+├── assets/
+│   └── aece-banner.svg       # Project README banner
 ├── artifacts/
 │   ├── aece/                 # React + Vite frontend (port 5173)
 │   │   └── src/pages/        # CommandCenter, CognitionLab, ExplainabilityLab,
